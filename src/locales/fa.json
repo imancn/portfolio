@@ -1,0 +1,47 @@
+{
+  "navigation": {
+    "intro": "معرفی",
+    "educational": "تحصیلات",
+    "resume": "سوابق کاری",
+    "projects": "پروژه‌ها",
+    "certificates": "مهارت‌ها",
+    "contact": "تماس"
+  },
+  "home": {
+    "name": "ایمان",
+    "surname": "سلطانی جهانگیرنیا",
+    "description": "مهندس نرم‌افزار با ۶ سال تجربه"
+  },
+  "about": {
+    "title": "تحصیلات",
+    "bachelor": "کارشناسی مهندسی نرم‌افزار - دانشگاه تهران",
+    "master": "فارغ‌التحصیل ۱۳۹۷"
+  },
+  "resume": {
+    "title": "سوابق کاری",
+    "dataEngineer": "مهندس داده در اینوکس - ساخت PostgreSQL مرکزی read-only برای visualization Metabase real-time",
+    "softwareEngineer": "مهندس نرم‌افزار در دیجی‌کالا - رهبری تیم ۳ نفره برای معماری سرویس Spring Boot برای ۶۰۰۰+ کارمند انبار",
+    "tapsellEngineer": "مهندس نرم‌افزار در تپسل - توسعه سرویس‌های یکپارچه‌سازی OpenRTB DSP CafeBazaar Discovery Ad",
+    "backendDeveloper": "توسعه‌دهنده بک‌اند در بانک گردشگری - انتشار و نگهداری ۱۶ API در User Service با افزایش عملکرد ۹۹٪"
+  },
+  "certificates": {
+    "title": "مهارت‌های فنی",
+    "java": "Java (۶+ سال)",
+    "mysql": "MySQL (۵+ سال)",
+    "springBoot": "Spring Boot (۵+ سال)",
+    "kotlin": "Kotlin (۴+ سال)",
+    "kafka": "Apache Kafka (۴+ سال)",
+    "elk": "Elastic Stack (۴+ سال)"
+  },
+  "contact": {
+    "title": "تماس",
+    "phone": "تلفن",
+    "email": "ایمیل",
+    "website": "وب‌سایت",
+    "linkedin": "لینکدین"
+  },
+  "buttons": {
+    "light": "روشن",
+    "dark": "تیره"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "navigation": {
+    "intro": "Intro",
+    "educational": "Education",
+    "resume": "Resume",
+    "projects": "Projects",
+    "certificates": "Skills",
+    "contact": "Contact"
+  },
+  "home": {
+    "name": "Iman",
+    "surname": "Soltani Jahangirnia",
+    "description": "Software Engineer with 6 years of experience"
+  },
+  "about": {
+    "title": "Education",
+    "bachelor": "Bachelor of Computer Software Engineering - University of Tehran",
+    "master": "Graduated in 2018"
+  },
+  "resume": {
+    "title": "Work Experience",
+    "dataEngineer": "Data Engineer at Invex - Built central read-only PostgreSQL via logical replication for real-time Metabase visualization",
+    "softwareEngineer": "Software Engineer at Digikala - Led team of 3 to architect and deliver Spring Boot service for 6,000+ warehouse staff",
+    "tapsellEngineer": "Software Engineer at Tapsell - Developed CafeBazaar Discovery Ad OpenRTB DSP integration services",
+    "backendDeveloper": "Backend Developer at Tourism Bank - Published and maintained 16 APIs in User Service with 99% performance boost"
+  },
+  "certificates": {
+    "title": "Technical Skills",
+    "java": "Java (6+ Years)",
+    "mysql": "MySQL (5+ Years)",
+    "springBoot": "Spring Boot (5+ Years)",
+    "kotlin": "Kotlin (4+ Years)",
+    "kafka": "Apache Kafka (4+ Years)",
+    "elk": "Elastic Stack (4+ Years)"
+  },
+  "contact": {
+    "title": "Contact",
+    "phone": "Phone",
+    "email": "Email",
+    "website": "Website",
+    "linkedin": "LinkedIn"
+  },
+  "buttons": {
+    "light": "Light",
+    "dark": "Dark"
+  }
+}

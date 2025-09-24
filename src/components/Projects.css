@@ -1,0 +1,308 @@
+/* ==========================================================================
+   Projects Section - Professional Styles
+   ========================================================================== */
+
+.projects-section {
+  min-height: 100vh;
+  padding: var(--space-8) 0;
+  background: transparent;
+  transition: background var(--transition-normal);
+}
+
+.projects-section.dark {
+  background: transparent;
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-8);
+}
+
+.projects-card {
+  background: var(--color-bg-card);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-3xl);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-2xl);
+  border: 1px solid var(--color-border-primary);
+  transition: all var(--transition-normal);
+}
+
+.projects-section.dark .projects-card {
+  background: var(--color-bg-card);
+  border-color: var(--color-border-primary);
+}
+
+.projects-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.projects-image-container {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.projects-icon {
+  font-size: 24px;
+  color: white;
+}
+
+.projects-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+}
+
+.projects-section.dark .projects-title {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.project-item {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: var(--color-bg-card);
+  border-radius: 15px;
+  border: 1px solid var(--color-border-primary);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.projects-section.dark .project-item {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border-primary);
+}
+
+.project-item:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.projects-section.dark .project-item:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.company-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg-elevated);
+  box-shadow: var(--shadow-md);
+  flex-shrink: 0;
+}
+
+.projects-section.dark .company-icon {
+  background: var(--color-bg-elevated);
+}
+
+.company-icon img {
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.default-icon {
+  font-size: 24px;
+}
+
+.project-content {
+  flex: 1;
+}
+
+.project-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0 0 0.5rem 0;
+}
+
+.projects-section.dark .project-title {
+  color: var(--color-text-primary);
+}
+
+.project-position-name {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.projects-section.dark .project-position-name {
+  color: var(--color-primary);
+}
+
+.project-metadata {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.projects-section.dark .project-metadata {
+  color: var(--color-text-secondary);
+}
+
+.company-name {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.projects-section.dark .company-name {
+  color: var(--color-text-primary);
+}
+
+.country-name,
+.job-type {
+  color: var(--color-text-tertiary);
+}
+
+.projects-section.dark .country-name,
+.projects-section.dark .job-type {
+  color: var(--color-text-tertiary);
+}
+
+.position-time {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  color: var(--color-text-inverse);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+}
+
+.time {
+  margin-bottom: var(--space-4);
+}
+
+.position-date-range {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.projects-section.dark .position-date-range {
+  color: var(--color-text-secondary);
+}
+
+.project-desc {
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+  font-size: var(--font-size-sm);
+}
+
+.projects-section.dark .project-desc {
+  color: var(--color-text-secondary);
+}
+
+.project-desc p {
+  margin: 0;
+}
+
+/* ==========================================================================
+   Responsive Design
+   ========================================================================== */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .projects-container {
+    padding: 0 var(--space-4);
+  }
+  
+  .projects-card {
+    padding: var(--space-6);
+  }
+  
+  .projects-title {
+    font-size: var(--font-size-3xl);
+  }
+  
+  .project-item {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  
+  .company-icon {
+    align-self: flex-start;
+  }
+  
+  .project-metadata {
+    flex-direction: column;
+    gap: var(--space-1);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .projects-container {
+    padding: 0 var(--space-3);
+  }
+  
+  .projects-card {
+    padding: var(--space-4);
+  }
+  
+  .projects-title {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .project-item {
+    padding: var(--space-4);
+  }
+}
+
+/* ==========================================================================
+   RTL Support
+   ========================================================================== */
+
+/* RTL Layout */
+[dir="rtl"] .projects-header {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .project-item {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .project-content {
+  text-align: right;
+}
+
+[dir="rtl"] .project-metadata {
+  text-align: right;
+}
+
+[dir="rtl"] .project-desc {
+  text-align: right;
+}
+
+/* RTL Responsive */
+@media (max-width: 768px) {
+  [dir="rtl"] .project-item {
+    flex-direction: column;
+  }
+}

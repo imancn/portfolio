@@ -1,0 +1,499 @@
+/* Professional Resume Section */
+.resume-section {
+  background: transparent;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.resume-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.resume-card {
+  background: var(--color-bg-card);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  box-shadow: var(--shadow-2xl);
+  border: 1px solid var(--color-border-primary);
+  overflow: hidden;
+  padding: 40px;
+}
+
+.resume-header {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 50px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--color-border-primary);
+}
+
+.resume-image-container {
+  flex-shrink: 0;
+}
+
+.resume-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  border-radius: var(--radius-3xl);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-inverse);
+  font-size: var(--font-size-4xl);
+  box-shadow: var(--shadow-lg);
+}
+
+.resume-content {
+  flex: 1;
+}
+
+.resume-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.timeline-item {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-primary);
+  border-radius: 16px;
+  padding: 32px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  transition: width 0.3s ease;
+}
+
+.timeline-item:hover::before {
+  width: 6px;
+}
+
+.timeline-item:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-primary);
+}
+
+.timeline-content {
+  position: relative;
+  z-index: 1;
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.timeline-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.timeline-period {
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.company {
+  font-size: 1rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.experience-text {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Work Experience Items */
+.experiences-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.work-experience {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: var(--color-bg-card);
+  border-radius: 15px;
+  border: 1px solid var(--color-border-primary);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.work-experience::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  transition: width 0.3s ease;
+}
+
+.work-experience:hover::before {
+  width: 6px;
+}
+
+.work-experience:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-primary);
+}
+
+.company-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg-elevated);
+  box-shadow: var(--shadow-md);
+  flex-shrink: 0;
+}
+
+.company-icon img {
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.default-icon {
+  font-size: 24px;
+}
+
+.job-content {
+  flex: 1;
+}
+
+.job-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0 0 0.5rem 0;
+}
+
+.job-position-name {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.job-metadata {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  align-items: center;
+}
+
+.company-name {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.country-name,
+.job-type {
+  color: var(--color-text-tertiary);
+}
+
+.position-time {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  color: var(--color-text-inverse);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  margin-left: auto;
+}
+
+.time {
+  margin-bottom: var(--space-4);
+}
+
+.position-date-range {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.job-desc {
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+  font-size: var(--font-size-sm);
+}
+
+.job-desc p {
+  margin: 0;
+}
+
+/* Dark Mode */
+.resume-section.dark {
+  background: transparent;
+}
+
+.resume-section.dark .resume-card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border-primary);
+  box-shadow: var(--shadow-2xl);
+}
+
+.resume-section.dark .resume-header {
+  border-bottom-color: var(--color-border-primary);
+}
+
+.resume-section.dark .resume-title {
+  color: var(--color-text-primary);
+}
+
+.resume-section.dark .timeline-item {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-primary);
+}
+
+.resume-section.dark .timeline-item:hover {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+.resume-section.dark .timeline-title {
+  color: var(--color-text-primary);
+}
+
+.resume-section.dark .company {
+  color: var(--color-primary);
+}
+
+.resume-section.dark .experience-text {
+  color: var(--color-text-secondary);
+}
+
+/* Dark Mode for Work Experience */
+.resume-section.dark .work-experience {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border-primary);
+}
+
+.resume-section.dark .work-experience:hover {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+.resume-section.dark .job-title {
+  color: var(--color-text-primary);
+}
+
+.resume-section.dark .job-position-name {
+  color: var(--color-primary);
+}
+
+.resume-section.dark .job-metadata {
+  color: var(--color-text-secondary);
+}
+
+.resume-section.dark .company-name {
+  color: var(--color-text-primary);
+}
+
+.resume-section.dark .country-name,
+.resume-section.dark .job-type {
+  color: var(--color-text-tertiary);
+}
+
+.resume-section.dark .position-date-range {
+  color: var(--color-text-secondary);
+}
+
+.resume-section.dark .job-desc {
+  color: var(--color-text-secondary);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .resume-section {
+    padding: 40px 20px;
+  }
+  
+  .resume-card {
+    padding: 40px 30px;
+  }
+  
+  .resume-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+  }
+  
+  .resume-title {
+    font-size: 2rem;
+  }
+  
+  .timeline-item {
+    padding: 24px;
+  }
+  
+  .timeline-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .work-experience {
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  
+  .company-icon {
+    align-self: flex-start;
+  }
+  
+  .job-metadata {
+    flex-direction: column;
+    gap: var(--space-1);
+    align-items: flex-start;
+  }
+  
+  .position-time {
+    margin-left: 0;
+    margin-right: 0;
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .resume-card {
+    padding: 30px 20px;
+  }
+  
+  .resume-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+  }
+  
+  .resume-title {
+    font-size: 1.75rem;
+  }
+  
+  .timeline-item {
+    padding: 20px;
+  }
+  
+  .timeline-title {
+    font-size: 1.125rem;
+  }
+  
+  .work-experience {
+    padding: var(--space-4);
+  }
+  
+  .job-title {
+    font-size: 1.25rem;
+  }
+  
+  .company-icon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .default-icon {
+    font-size: 20px;
+  }
+}
+
+/* RTL Support */
+[dir="rtl"] .resume-header {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .resume-content {
+  text-align: right;
+}
+
+[dir="rtl"] .work-experience {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .work-experience::before {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .job-content {
+  text-align: right;
+}
+
+[dir="rtl"] .job-metadata {
+  text-align: right;
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .position-time {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+[dir="rtl"] .job-desc {
+  text-align: right;
+}
+
+[dir="rtl"] .job-desc p {
+  text-align: right;
+}
+
+[dir="rtl"] .timeline-item::before {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .timeline-header {
+  flex-direction: row-reverse;
+}
